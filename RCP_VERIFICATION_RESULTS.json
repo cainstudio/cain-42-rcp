@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.rcp.verification.v1",
+ "command": "python3 -I verify_rcp_offline.py <clean-copy>",
+ "output": "111/111 checks passed",
+ "exit_code": 0
+}
