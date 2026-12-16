@@ -1,0 +1,3 @@
+list,listed_file,listed_sha256,finding,public_copy_repository,public_copy_path,in_private_archive
+bundle/MANIFEST.json,RCP_MEMORY.json,30d5ede8139136a8fc9ec2f865f79715dfe07627d6ec48683baf1b6ee9266b1a,public copy in another repository,cain-42-claim-poison-boundary,bundles/rcp-run-passport-2026-11-28/RCP_MEMORY.json,no
+bundle/RCP_MANIFEST.json,RCP_MEMORY.json,30d5ede8139136a8fc9ec2f865f79715dfe07627d6ec48683baf1b6ee9266b1a,public copy in another repository,cain-42-claim-poison-boundary,bundles/rcp-run-passport-2026-11-28/RCP_MEMORY.json,no
